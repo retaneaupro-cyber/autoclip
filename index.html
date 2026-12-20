@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoClip</title>
+<meta name="description" content="AutoClip is a Windows app that cuts long recordings into short clips and sends approved clips to your social accounts.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon-192.png" width="40" height="40" alt="AutoClip app icon"><span>AutoClip</span></a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <img src="icon-192.png" width="128" height="128" alt="AutoClip app icon">
+    <div class="hero-text">
+      <h1>AutoClip</h1>
+      <p class="lead">A Windows desktop app that cuts long recordings into short vertical clips, lets you review every clip, and delivers the ones you approve to your social accounts.</p>
+      <p class="legal-links"><a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="features">
+    <h2>What AutoClip does</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Finds the moments</h3>
+        <p>Import a recording you are allowed to use. AutoClip reads the speech transcript and the replay chat, when there is one, to suggest moments worth clipping.</p>
+      </div>
+      <div class="card">
+        <h3>Puts you in review</h3>
+        <p>Check the excerpt, framing, subtitles and caption of every clip. Nothing leaves your computer until you approve it.</p>
+      </div>
+      <div class="card">
+        <h3>Plans the release</h3>
+        <p>Choose the clip, the destination and the time in Scheduler, then confirm. Scheduled shows what was sent and its status.</p>
+      </div>
+      <div class="card">
+        <h3>Keeps track</h3>
+        <p>The local dashboard links each published post to its clip and shows the engagement counts the platform makes available.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Choose a source.</strong> Import a long recording, such as a past live stream, that you have permission to use.</li>
+      <li><strong>Review the clip.</strong> Watch the proposed clip, fix the caption and approve it or reject it.</li>
+      <li><strong>Connect an account.</strong> In Accounts, sign in to the destination on that platform's own sign-in page and check the permissions. Signing in does not switch on publishing: that is a separate control.</li>
+      <li><strong>Schedule and confirm.</strong> In Scheduler, pick an approved clip, a destination and a time. AutoClip shows a review of exactly what will be sent. Nothing is sent before you confirm.</li>
+      <li><strong>Follow the result.</strong> Scheduled lists every confirmed release with its status on each platform.</li>
+    </ol>
+  </section>
+
+  <section id="tiktok">
+    <h2>AutoClip and TikTok</h2>
+    <div class="panel">
+      <p>AutoClip sends a clip you approved to your TikTok inbox as a draft. You finish the post and publish it yourself in TikTok.</p>
+
+      <h3>Signing in</h3>
+      <p>In Accounts, choose <strong>Continue with TikTok</strong>. AutoClip opens TikTok's own sign-in page in your browser (TikTok Login Kit). AutoClip never sees your TikTok password. Back in AutoClip, you check the account name and confirm it.</p>
+
+      <h3>Permissions AutoClip asks for</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Permission</th><th>What AutoClip does with it</th><th>Why</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>user.info.basic</code></td>
+              <td>Reads your display name and your Open ID, an identifier TikTok creates for this app.</td>
+              <td>To show you which account is connected and to make sure a draft only ever goes to that account.</td>
+            </tr>
+            <tr>
+              <td><code>video.upload</code></td>
+              <td>Uploads one video file that you selected and confirmed to your TikTok inbox as a draft, then checks whether TikTok received it.</td>
+              <td>So you can open the draft in TikTok, set the caption and privacy, and post it.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Sending a draft</h3>
+      <ol>
+        <li>Turn on TikTok inbox delivery for the connected account in Accounts.</li>
+        <li>In Scheduler, pick an approved clip, select TikTok and choose <strong>Review schedule</strong>.</li>
+        <li>Confirm that you hold the rights to the clip and choose <strong>Send draft now</strong>.</li>
+        <li>AutoClip uploads the video to TikTok. TikTok sends a notification to your TikTok inbox.</li>
+        <li>Open the notification in the TikTok app, edit the caption, choose who can see the video, and post it.</li>
+      </ol>
+
+      <p class="note">AutoClip does not publish to your TikTok profile by itself. It does not read your TikTok videos, followers, likes, comments or statistics.</p>
+
+      <h3>Disconnecting</h3>
+      <p>You can remove AutoClip at any time in the TikTok app, in the list of apps that have access to your account. See <a href="privacy.html#your-controls">your controls</a> in the Privacy Policy for what stays on the computer and how to remove it.</p>
+    </div>
+  </section>
+
+  <section id="other-services">
+    <h2>Other connected services</h2>
+    <p>AutoClip can also deliver approved clips to YouTube, Facebook and Instagram. Each account is connected on that platform's own sign-in page, has its own publishing switch, and receives only the clips you confirm in Scheduler. AutoClip uses YouTube API Services.</p>
+  </section>
+
+  <section id="get-autoclip">
+    <h2>Requirements and availability</h2>
+    <p>AutoClip runs on Windows. Your recordings, clips, schedules and account connections stay on the computer running the app. This website describes the app; it does not host your media and never asks for account credentials.</p>
+    <p>AutoClip is installed and run by its operator, Retaneaupro-Cyber, for the channels the operator manages. It is not offered as a public download.</p>
+  </section>
+
+  <section id="help">
+    <h2>Help</h2>
+    <dl class="faq">
+      <dt>A release is missing. Should I send it again?</dt>
+      <dd>Check the destination account and Scheduled first. A platform may still be processing the video, and sending it twice can create a duplicate.</dd>
+      <dt>I sent a draft but see nothing in TikTok.</dt>
+      <dd>Look for the notification in the inbox of the TikTok app, signed in to the same account that Accounts shows as connected. Scheduled shows whether TikTok has confirmed the delivery.</dd>
+      <dt>How do I stop a connection?</dt>
+      <dd>Revoke AutoClip in the connected platform's settings. The <a href="privacy.html#your-controls">Privacy Policy</a> lists the separate steps for removing what is stored on the computer.</dd>
+      <dt>Who do I contact?</dt>
+      <dd>Write to the address at the bottom of this page. Name the platform and describe the problem. Never send passwords, login codes or tokens.</dd>
+    </dl>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon-192.png" width="28" height="28" alt="AutoClip app icon"><span>AutoClip</span></a>
+    <p>AutoClip is operated by Retaneaupro-Cyber. Contact: <a href="mailto:CONTACT_EMAIL_HERE">CONTACT_EMAIL_HERE</a></p>
+    <p><a href="index.html">Home</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
